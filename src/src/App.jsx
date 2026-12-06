@@ -1,9 +1,8 @@
-function App() {
+export default function App() {
   return (
-    <div>
-      <h1>مرحبا بالعالم</h1>
-    </div>
+    <main>
+      <h1>My App</h1>
+      <p>Application Started Successfully</p>
+    </main>
   );
 }
-
-export default App;
